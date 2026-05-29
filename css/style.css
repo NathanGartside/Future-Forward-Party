@@ -1,0 +1,48 @@
+/* 
+Three Colors
+White: #F3F3F4
+Blue: #40798C
+Orange: #E88D67
+*/
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+body {
+    color: #40798C;
+    text-align: center;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #e88d67;
+}
+nav {
+    width: 50%;
+    display: flex;
+}
+
+nav a {
+    margin: auto;
+    text-align: center;
+    text-decoration: none;
+    font-size: 2em;
+    color: #40798C;
+}
+
+.platforms {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.platform {
+    background-color: #edd8c1;
+    padding: 20px;
+    border-radius: 10px;
+}
