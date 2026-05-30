@@ -46,3 +46,15 @@ nav a {
     padding: 20px;
     border-radius: 10px;
 }
+
+.campaign-strategy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.strategy {
+    background-color: #edd8c1;
+    padding: 20px;
+    border-radius: 10px;
+}
