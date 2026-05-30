@@ -58,3 +58,11 @@ nav a {
     padding: 20px;
     border-radius: 10px;
 }
+
+.reflections {
+    text-align: left;
+}
+
+.reflections p {
+    text-indent: 40px;
+}
